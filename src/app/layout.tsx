@@ -6,6 +6,7 @@ import { SiteChrome } from '@/components/SiteChrome';
 import { Footer } from '@/components/Footer';
 import { JsonLd } from '@/components/JsonLd';
 import { organizationLd, websiteLd } from '@/lib/jsonld';
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = localFont({
   src: './inter-latin.woff2',
@@ -53,6 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <JsonLd data={[organizationLd(), websiteLd()]} />
         <SiteChrome footer={<Footer />}>{children}</SiteChrome>
+        <Analytics />
       </body>
     </html>
   );
