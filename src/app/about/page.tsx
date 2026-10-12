@@ -92,10 +92,10 @@ export default function AboutPage() {
             <p className="eyebrow">Leadership</p>
             <h2 id="founders-title" className="h-section mt-3">Meet the founders</h2>
           </Reveal>
-          <ul className="mt-8 grid gap-5 md:grid-cols-2">
+          <ul className="mt-8 grid items-stretch gap-5 md:grid-cols-2">
             {founders.map((f, i) => (
-              <li key={f.id}>
-                <Reveal delay={i * 0.08} className="h-full">
+              <li key={f.id} className="flex">
+                <Reveal delay={i * 0.08} className="h-full w-full">
                   <FounderCard founder={f} variant="dark" />
                 </Reveal>
               </li>

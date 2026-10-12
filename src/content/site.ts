@@ -9,7 +9,10 @@ export const SITE = {
   shortDescription:
     'Cybersecurity, VAPT, website development and e-commerce solutions for businesses.',
   /** Owner-confirmed contact details (see docs/missing-content.md). */
-  email: 'greynodlabs@gmail.com',
+  /** Primary business email. */
+  email: 'info@greynodlabs.com',
+  /** Secondary email. */
+  emailSecondary: 'greynodlabs@gmail.com',
   phoneDisplay: '+91 98465 14798',
   phoneTel: '+919846514798',
   whatsappNumber: '919846514798',

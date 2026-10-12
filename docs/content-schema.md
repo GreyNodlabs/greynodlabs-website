@@ -84,3 +84,7 @@ Records with `placeholder: true` render a "coming soon" card and emit **no** Per
 * **Project:** `title, slug, category (ecommerce | custom-development | business-community), summary, servicesDelivered[], projectUrl?, coverImage, gallery?, displayOrder, featured, status, seo` (+ `content`).
 * **Article:** `title, slug, summary (excerpt), content, coverImage, authorId?, publishedAt/updatedAt, tags, seo, status`.
 * **Service:** optional `enquiryLabel` for the contact dropdown.
+
+## CMS data files (JSON-backed)
+`projects.ts`, `articles.ts` and `founders.ts` import their records from `src/content/data/*.json`. See `docs/cms-integration.md`.
+Founders: `qualifications` = education, `certifications` and `skills` (focus) are website-owned.
