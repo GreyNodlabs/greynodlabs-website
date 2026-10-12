@@ -34,9 +34,6 @@ export function Hero() {
             <ButtonLink href="/services" variant="ghost">
               Explore Services
             </ButtonLink>
-            <ButtonLink href="/about#founders" variant="outline">
-              Meet Our Founders
-            </ButtonLink>
           </div>
           <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-light">
             {CHECKS.map((c) => (
