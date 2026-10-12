@@ -167,22 +167,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* FOUNDERS */}
-      {founders.length > 0 && (
-        <section className="section-light angled" aria-labelledby="founders-title">
-          <div className="container-x">
-            <SectionHeading eyebrow="Leadership" title="Meet the Founders" as="h2" />
-            <ul className="mt-8 grid items-stretch gap-5 md:grid-cols-2">
-              {founders.map((f) => (
-                <li key={f.id} className="flex">
-                  <FounderCard founder={f} compact variant="dark" />
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      )}
-
       {/* INSIGHTS */}
       <section id="insights" className="section-light angled" aria-labelledby="insights-title">
         <div className="container-x">
