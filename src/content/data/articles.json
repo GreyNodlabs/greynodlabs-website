@@ -2,7 +2,7 @@
   {
     "id": "art-common-web-vulnerabilities",
     "slug": "common-web-vulnerabilities",
-    "title": "Common Web Vulnerabilities and How to Prevent Them",
+    "title": "Common Web Vulnerabilities and How to Prevent The",
     "summary": "A plain-language tour of the web vulnerability classes that most often cause real incidents, and the practical habits that prevent them.",
     "category": "cybersecurity",
     "tags": [
@@ -55,8 +55,8 @@
       },
       {
         "type": "code",
-        "language": "ts",
-        "code": "// Unsafe: user input is concatenated into the query\ndb.query(\"SELECT * FROM users WHERE email = '\" + email + \"'\");\n\n// Safer: the value is passed separately from the query\ndb.query(\"SELECT * FROM users WHERE email = $1\", [email]);"
+        "code": "// Unsafe: user input is concatenated into the query\ndb.query(\"SELECT * FROM users WHERE email = '\" + email + \"'\");\n\n// Safer: the value is passed separately from the query\ndb.query(\"SELECT * FROM users WHERE email = $1\", [email]);",
+        "language": "ts"
       },
       {
         "type": "h2",
@@ -129,7 +129,7 @@
     "status": "published",
     "featured": true,
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-10-11",
+    "updatedAt": "2026-10-12",
     "needsReview": true
   },
   {
