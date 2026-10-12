@@ -1,39 +1,16 @@
 import type { Founder, HomepageFeatures } from './types';
+import data from './data/founders.json';
 
 /**
- * Single source of truth for the founders (CMS-ready: see docs/content-schema.md).
- * Names and titles are owner-confirmed. Qualifications, certifications, biographies and
- * photos are NOT yet finalised, so none are shown and none are invented. Add them here
- * (or via a future CMS) once approved; the UI picks them up automatically.
+ * Founders. CMS-managed: the records live in `./data/founders.json`. The CMS edits only
+ * `name`, `role`, `portrait` and `qualifications` of existing founders; every other field
+ * (id, slug, bio, certifications, skills, links, order, status, seo) is website-owned and preserved.
+ * Names, titles, qualifications and certifications are owner-supplied; nothing is invented.
  * A /founders/[slug] profile page is generated only for a founder who has a bio.
  */
-export const founders: Founder[] = [
-  {
-    id: 'founder-vishnu-prasad',
-    slug: 'vishnu-prasad',
-    name: 'Vishnu Prasad',
-    role: 'Co-founder & Managing Director',
-    bio: [],
-    qualifications: [],
-    certifications: [],
-    links: [],
-    displayOrder: 1,
-    status: 'published',
-  },
-  {
-    id: 'founder-abhinav',
-    slug: 'abhinav',
-    name: 'Abhinav',
-    role: 'Co-founder & Head of Cybersecurity',
-    bio: [],
-    qualifications: [],
-    certifications: [],
-    links: [],
-    displayOrder: 2,
-    status: 'published',
-  },
-];
+export const founders = data as Founder[];
 
+/** Website-owned homepage selection (not edited by the CMS; the CMS reads this file to warn about deleted records). */
 export const homepageFeatures: HomepageFeatures = {
   projectIds: ['prj-herbalever', 'prj-mr-analyst', 'prj-essal-group-uae', 'prj-balussery-town-lions-club'],
   articleIds: ['art-common-web-vulnerabilities', 'art-beginners-guide-penetration-testing', 'art-choosing-shopify-woocommerce-or-custom'],

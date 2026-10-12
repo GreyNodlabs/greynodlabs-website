@@ -39,12 +39,7 @@ export function FounderCard({ founder, compact = false, variant = 'light' }: { f
         </h3>
         <p className="text-sm font-semibold text-violet-deep">{founder.role}</p>
         {!compact && founder.bio[0] && <p className="mt-3 text-sm leading-relaxed text-muted-dark">{founder.bio[0]}</p>}
-        {founder.qualifications.length > 0 && (
-          <p className="mt-3 text-sm text-muted-dark"><span className="font-semibold text-text-dark">Qualifications: </span>{founder.qualifications.map((q) => q.title).join(', ')}</p>
-        )}
-        {founder.certifications.length > 0 && (
-          <p className="mt-1 text-sm text-muted-dark"><span className="font-semibold text-text-dark">Certifications: </span>{founder.certifications.map((q) => q.title).join(', ')}</p>
-        )}
+        <Credentials founder={founder} tone="light" />
         {founder.links.length > 0 && (
           <ul className="mt-4 flex gap-2">
             {founder.links.map((l) => (
@@ -66,7 +61,7 @@ function DarkFounderCard({ founder, compact, host, hasProfile }: { founder: Foun
   return (
     <article
       id={founder.slug}
-      className="group relative h-full overflow-hidden rounded-[1.5rem] border border-white/10 bg-gradient-to-b from-white/[.05] to-white/[.015] p-7 shadow-[0_24px_60px_-30px_rgba(0,0,0,.8)] transition duration-300 hover:-translate-y-1 hover:border-violet/45 hover:shadow-[0_28px_70px_-28px_rgba(108,79,255,.45)] sm:p-8"
+      className="group relative flex h-full w-full flex-col overflow-hidden rounded-[1.5rem] border border-white/10 bg-[#171821] bg-gradient-to-b from-white/[.05] to-white/[.01] p-7 shadow-[0_24px_60px_-30px_rgba(0,0,0,.8)] transition duration-300 hover:-translate-y-1 hover:border-violet/45 hover:shadow-[0_28px_70px_-28px_rgba(108,79,255,.45)] sm:p-8"
     >
       <span aria-hidden="true" className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-violet-soft/70 to-transparent" />
       <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center">
@@ -95,12 +90,7 @@ function DarkFounderCard({ founder, compact, host, hasProfile }: { founder: Foun
       </div>
 
       {!compact && founder.bio[0] && <p className="mt-6 text-sm leading-relaxed text-muted-light">{founder.bio[0]}</p>}
-      {founder.qualifications.length > 0 && (
-        <p className="mt-5 text-sm text-muted-light"><span className="font-semibold text-white">Qualifications: </span>{founder.qualifications.map((q) => q.title).join(', ')}</p>
-      )}
-      {founder.certifications.length > 0 && (
-        <p className="mt-2 text-sm text-muted-light"><span className="font-semibold text-white">Certifications: </span>{founder.certifications.map((q) => q.title).join(', ')}</p>
-      )}
+      <Credentials founder={founder} tone="dark" />
       {founder.links.length > 0 && (
         <ul className="mt-5 flex gap-2">
           {founder.links.map((l) => (
@@ -113,5 +103,32 @@ function DarkFounderCard({ founder, compact, host, hasProfile }: { founder: Foun
         </ul>
       )}
     </article>
+  );
+}
+
+/** Education, certifications and focus areas as compact labelled groups. Each group renders only when supplied. */
+function Credentials({ founder, tone }: { founder: Founder; tone: 'light' | 'dark' }) {
+  const dark = tone === 'dark';
+  const groups = [
+    { label: 'Education', items: founder.qualifications.map((q) => q.title) },
+    { label: 'Certifications', items: founder.certifications.map((q) => q.title) },
+    { label: 'Focus', items: founder.skills ?? [] },
+  ].filter((g) => g.items.length > 0);
+  if (groups.length === 0) return null;
+  return (
+    <dl className={`mt-5 space-y-3.5 border-t pt-5 ${dark ? 'border-white/10' : 'border-line-light'}`}>
+      {groups.map((g) => (
+        <div key={g.label}>
+          <dt className={`text-[0.7rem] font-bold uppercase tracking-wider ${dark ? 'text-violet-soft' : 'text-violet-deep'}`}>{g.label}</dt>
+          <dd className="mt-1.5">
+            <ul className="flex flex-wrap gap-2">
+              {g.items.map((t) => (
+                <li key={t} className={`rounded-full border px-3 py-1 text-[0.78rem] leading-snug ${dark ? 'border-white/12 bg-white/5 text-violet-pale' : 'border-violet/25 bg-violet/10 text-violet-deep'}`}>{t}</li>
+              ))}
+            </ul>
+          </dd>
+        </div>
+      ))}
+    </dl>
   );
 }

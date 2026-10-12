@@ -1,0 +1,302 @@
+[
+  {
+    "id": "art-common-web-vulnerabilities",
+    "slug": "common-web-vulnerabilities",
+    "title": "Common Web Vulnerabilities and How to Prevent Them",
+    "summary": "A plain-language tour of the web vulnerability classes that most often cause real incidents, and the practical habits that prevent them.",
+    "category": "cybersecurity",
+    "tags": [
+      "OWASP",
+      "Secure development",
+      "Web security"
+    ],
+    "coverImage": {
+      "src": "/images/articles/common-web-vulnerabilities.webp",
+      "alt": "Abstract illustration of code brackets and a bug on a dark violet background",
+      "width": 1200,
+      "height": 630
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Most web security incidents do not come from exotic attacks. They come from a small set of well-understood weaknesses that keep reappearing. The [OWASP Top 10](https://owasp.org/www-project-top-ten/) is the best-known catalogue of them. This article explains the classes that matter most to business websites and how to prevent each one."
+      },
+      {
+        "type": "h2",
+        "text": "Broken access control"
+      },
+      {
+        "type": "p",
+        "text": "This happens when the application fails to check whether the current user is allowed to perform an action or view a record. A classic example is changing an ID in a URL and seeing someone else's data."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Enforce authorisation on the server for every request, never only in the user interface.",
+          "Deny by default and grant access explicitly.",
+          "Test every role against every endpoint, including APIs."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Injection"
+      },
+      {
+        "type": "p",
+        "text": "Injection occurs when untrusted input is interpreted as part of a command or query, for example SQL. The attacker's data becomes code."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Use parameterised queries or a trusted ORM instead of building queries from strings.",
+          "Validate input on the server, using allow-lists where possible.",
+          "Run database accounts with the minimum privileges they need."
+        ]
+      },
+      {
+        "type": "code",
+        "language": "ts",
+        "code": "// Unsafe: user input is concatenated into the query\ndb.query(\"SELECT * FROM users WHERE email = '\" + email + \"'\");\n\n// Safer: the value is passed separately from the query\ndb.query(\"SELECT * FROM users WHERE email = $1\", [email]);"
+      },
+      {
+        "type": "h2",
+        "text": "Cross-site scripting (XSS)"
+      },
+      {
+        "type": "p",
+        "text": "XSS lets an attacker run script in another user's browser by getting the site to output untrusted content unescaped."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Rely on a framework that escapes output by default and avoid bypassing it.",
+          "Sanitise any HTML you must accept with a maintained library.",
+          "Add a Content-Security-Policy header as defence in depth."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Authentication and session weaknesses"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hash passwords with a modern, slow algorithm such as Argon2 or bcrypt.",
+          "Offer multi-factor authentication for sensitive accounts.",
+          "Rate-limit login and password-reset endpoints.",
+          "Invalidate sessions on logout and password change."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Security misconfiguration and outdated components"
+      },
+      {
+        "type": "p",
+        "text": "Default credentials, verbose error messages, open storage buckets and unpatched libraries are everyday causes of compromise."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Keep dependencies updated and monitor them for known vulnerabilities.",
+          "Remove unused features, accounts and sample files.",
+          "Review production configuration separately from development."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Server-side request forgery (SSRF)"
+      },
+      {
+        "type": "p",
+        "text": "If your server fetches URLs supplied by users, an attacker may make it reach internal services. Validate destinations against an allow-list and block requests to internal address ranges."
+      },
+      {
+        "type": "h2",
+        "text": "Where testing fits"
+      },
+      {
+        "type": "p",
+        "text": "Secure coding prevents many of these issues, and independent testing finds the ones that slip through. If you would like a second pair of eyes on an application, see our [web application security testing](/services/web-application-security) service."
+      }
+    ],
+    "sources": [
+      {
+        "title": "OWASP Top 10",
+        "url": "https://owasp.org/www-project-top-ten/"
+      }
+    ],
+    "status": "published",
+    "featured": true,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsReview": true
+  },
+  {
+    "id": "art-beginners-guide-penetration-testing",
+    "slug": "beginners-guide-penetration-testing",
+    "title": "A Beginner's Guide to Penetration Testing",
+    "summary": "What a penetration test is, how it differs from a vulnerability scan, what happens during an engagement and how to prepare.",
+    "category": "cybersecurity",
+    "tags": [
+      "Penetration testing",
+      "VAPT",
+      "Getting started"
+    ],
+    "coverImage": {
+      "src": "/images/articles/beginners-guide-penetration-testing.webp",
+      "alt": "Abstract radar-style concentric circles on a dark violet background",
+      "width": 1200,
+      "height": 630
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "A penetration test is an authorised, controlled attempt to break into a system in order to find weaknesses before a real attacker does. The result is a report that tells you what was found, how serious it is and how to fix it."
+      },
+      {
+        "type": "h2",
+        "text": "Penetration test vs vulnerability scan"
+      },
+      {
+        "type": "p",
+        "text": "A vulnerability scan is automated. It checks systems against a list of known issues and is good at breadth. A penetration test adds human judgement: a tester chains weaknesses together, tries to exploit them and assesses real impact. Many engagements combine both, which is what the term VAPT refers to."
+      },
+      {
+        "type": "h2",
+        "text": "Authorisation comes first"
+      },
+      {
+        "type": "p",
+        "text": "Testing a system without permission is illegal in most places. A legitimate engagement starts with written authorisation from the owner of every in-scope asset, an agreed scope and rules of engagement."
+      },
+      {
+        "type": "h2",
+        "text": "The typical phases"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Scoping: agree targets, exclusions, timing and contacts.",
+          "Discovery: map the attack surface and gather information.",
+          "Assessment: look for and manually validate weaknesses.",
+          "Verification: within the agreed rules, confirm that findings are real and what their impact is.",
+          "Reporting: document validated findings with remediation advice.",
+          "Remediation: fix the issues. Retesting to verify the fixes is optional and agreed separately."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What a good report contains"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A summary non-technical readers can act on.",
+          "Each finding with evidence and reproduction steps.",
+          "A severity rating that reflects business impact.",
+          "Specific remediation guidance for developers."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How to prepare"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "List the systems you want tested and who owns them.",
+          "Prepare test accounts for each user role.",
+          "Agree a testing window and an emergency contact.",
+          "Take backups and tell hosting providers if they require notice."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Limits to keep in mind",
+        "text": "A penetration test is a point-in-time assessment of an agreed scope. It reduces risk, but it cannot guarantee that no vulnerabilities remain."
+      },
+      {
+        "type": "p",
+        "text": "To see how we work, read about our [VAPT service](/services/vapt) and our [VAPT scope and rules of engagement](/vapt-scope)."
+      }
+    ],
+    "status": "published",
+    "featured": true,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsReview": true
+  },
+  {
+    "id": "art-choosing-shopify-woocommerce-or-custom",
+    "slug": "choosing-shopify-woocommerce-or-custom",
+    "title": "Shopify, WooCommerce or a Custom Website: How to Choose",
+    "summary": "A practical way to choose between Shopify, WooCommerce and a custom-built website, based on what you sell, who will manage it and how you will maintain it.",
+    "category": "web-development",
+    "tags": [
+      "Shopify",
+      "WooCommerce",
+      "E-commerce",
+      "Website development"
+    ],
+    "coverImage": {
+      "src": "/images/articles/choosing-shopify-woocommerce-or-custom.webp",
+      "alt": "Abstract browser window wireframe on a dark violet background",
+      "width": 1200,
+      "height": 630
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "There is no single best platform for every business. The right choice depends on what you sell, who will manage the site day to day, how custom the experience needs to be and how much ongoing maintenance you can support."
+      },
+      {
+        "type": "h2",
+        "text": "Shopify"
+      },
+      {
+        "type": "p",
+        "text": "Shopify is a hosted commerce platform. It takes care of the store infrastructure, catalogue, checkout and payment integrations, so you can focus on products and customers. It suits businesses whose main goal is selling products online."
+      },
+      {
+        "type": "h2",
+        "text": "WooCommerce"
+      },
+      {
+        "type": "p",
+        "text": "WooCommerce is a store plugin for WordPress. It offers flexibility and fits businesses that already use WordPress or want a content-rich site with a shop. You manage hosting, updates and plugin security yourself, so regular maintenance matters."
+      },
+      {
+        "type": "h2",
+        "text": "A custom-built website"
+      },
+      {
+        "type": "p",
+        "text": "A custom website gives you full control over design and features. It suits needs that platforms do not cover well, such as a bespoke interface or a custom content management system, and needs someone to maintain the code."
+      },
+      {
+        "type": "h2",
+        "text": "Questions to ask before choosing"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Who will update products and content, and how often?",
+          "Which features are essential on day one?",
+          "What will hosting, maintenance and updates involve?",
+          "How will security updates be applied?",
+          "How easily could you move to another platform later?"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Whichever route you pick, secure configuration and regular maintenance matter. Our [e-commerce and Shopify development](/services/shopify), [website development](/services/web-development) and [website maintenance](/services/website-maintenance) services cover all three."
+      }
+    ],
+    "status": "published",
+    "featured": true,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsReview": true
+  }
+]

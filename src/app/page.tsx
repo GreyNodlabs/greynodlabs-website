@@ -172,10 +172,10 @@ export default function HomePage() {
         <section className="section-light angled" aria-labelledby="founders-title">
           <div className="container-x">
             <SectionHeading eyebrow="Leadership" title="Meet the Founders" as="h2" />
-            <ul className="mt-8 grid gap-5 md:grid-cols-2">
+            <ul className="mt-8 grid items-stretch gap-5 md:grid-cols-2">
               {founders.map((f) => (
-                <li key={f.id}>
-                  <FounderCard founder={f} compact />
+                <li key={f.id} className="flex">
+                  <FounderCard founder={f} compact variant="dark" />
                 </li>
               ))}
             </ul>
@@ -223,18 +223,16 @@ export default function HomePage() {
             <p className="lead mt-4 max-w-md">
               Have a project in mind or need a security assessment? Fill in the form and continue on WhatsApp, or reach us directly.
             </p>
-            <div className="mt-7">
-              <ButtonLink href="/contact" arrow>
-                Request a Consultation
-              </ButtonLink>
-            </div>
-            <ul className="mt-10 space-y-5">
+            <ul className="mt-8 space-y-5">
               <li className="flex items-start gap-3">
                 <Mail size={20} className="mt-0.5 text-violet-soft" aria-hidden="true" />
                 <div>
                   <p className="text-sm font-bold">Email</p>
-                  <a href={`mailto:${SITE.email}`} className="text-sm text-muted-light hover:text-white break-all">
+                  <a href={`mailto:${SITE.email}`} className="block text-sm text-muted-light hover:text-white break-all">
                     {SITE.email}
+                  </a>
+                  <a href={`mailto:${SITE.emailSecondary}`} className="mt-1 block text-sm text-muted-light hover:text-white break-all">
+                    {SITE.emailSecondary}
                   </a>
                 </div>
               </li>

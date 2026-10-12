@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     modifiedTime: a.updatedAt,
     tags: a.tags,
     eyebrow: CATEGORY_LABELS[a.category],
-    image: a.seo?.socialImage,
+    image: a.seo?.socialImage ?? a.coverImage.src,
     imageAlt: a.coverImage.alt,
     indexable: isIndexable(a.seo),
   });

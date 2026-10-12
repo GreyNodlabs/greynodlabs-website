@@ -12,7 +12,11 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
-  images: { formats: ['image/avif', 'image/webp'] },
+  images: {
+    formats: ['image/avif', 'image/webp'],
+    // CMS-managed images are served from Cloudinary (image delivery host only, image/upload path only).
+    remotePatterns: [{ protocol: 'https', hostname: 'res.cloudinary.com', pathname: '/*/image/upload/**' }],
+  },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },
