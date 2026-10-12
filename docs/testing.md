@@ -40,3 +40,8 @@ Real-device testing, deployed-URL tests, social-platform preview validators (nee
 - #10: root cause was scroll-reveal blocks (`[data-reveal]`) staying at opacity 0 until an IntersectionObserver fired. On small/touch viewports they now render visible (see `globals.css`); desktop animation unchanged.
 - #11: hamburger toggle hardened (`data-menu-toggle`, `touch-manipulation`, early-tap replay before hydration in `layout.tsx`/`Header.tsx`); mascot wrapped in an error boundary so a mascot failure cannot break the page.
 - Tested in Chromium (Playwright, touch emulation) only; iOS Safari/WebKit was not available and is untested.
+
+## CMS integration (staging)
+- CMS validators run against `src/content/data/*.json`: all valid; `mergeRecord` round trip lossless.
+- Browser run (Chromium, 320/390/820/1440): no "Request a Consultation" text on 10 routes, both emails as `mailto:`, no horizontal overflow, no placeholder text, founder photos load, iframe loads only after click and is sandboxed.
+- Not tested: live Sync/Preview/Publish against GitHub; iOS Safari; real project screenshots.

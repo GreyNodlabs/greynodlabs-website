@@ -33,6 +33,7 @@ export function Footer() {
             </p>
             <ul className="mt-5 space-y-2 text-sm text-muted-light">
               <li><a href={`mailto:${SITE.email}`} className="break-all hover:text-white">{SITE.email}</a></li>
+              <li><a href={`mailto:${SITE.emailSecondary}`} className="break-all hover:text-white">{SITE.emailSecondary}</a></li>
               <li><a href={`tel:${SITE.phoneTel}`} className="hover:text-white">{SITE.phoneDisplay}</a></li>
               <li>{SITE.location}</li>
             </ul>

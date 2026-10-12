@@ -1,0 +1,612 @@
+[
+  {
+    "id": "prj-herbalever",
+    "slug": "herbalever",
+    "title": "Herbalever",
+    "summary": "A Shopify e-commerce store: store development, custom UI, SEO and payment gateway integration.",
+    "category": "ecommerce",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "Shopify store development",
+      "Custom UI",
+      "SEO",
+      "Payment gateway integration"
+    ],
+    "tags": [
+      "Shopify",
+      "SEO"
+    ],
+    "displayOrder": 1,
+    "coverImage": {
+      "src": "/images/projects/herbalever.webp",
+      "alt": "GreyNod Labs project card for Herbalever",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Herbalever is a Shopify e-commerce website built by GreyNod Labs and live at herbalever.com. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Development of the online store on Shopify.",
+          "A custom user interface for the storefront.",
+          "Search engine optimisation (SEO) for the website.",
+          "Integration of a payment gateway for online payments."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Platform"
+      },
+      {
+        "type": "p",
+        "text": "The website runs on Shopify, with a custom user interface designed and built by GreyNod Labs."
+      }
+    ],
+    "projectUrl": "https://herbalever.com/",
+    "status": "published",
+    "featured": true,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-aura-manjus",
+    "slug": "aura-manjus",
+    "title": "Aura Manjus",
+    "summary": "A Shopify e-commerce store: store development, custom UI, SEO and payment gateway integration.",
+    "category": "ecommerce",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "Shopify store development",
+      "Custom UI",
+      "SEO",
+      "Payment gateway integration"
+    ],
+    "tags": [
+      "Shopify",
+      "SEO"
+    ],
+    "displayOrder": 2,
+    "coverImage": {
+      "src": "/images/projects/aura-manjus.webp",
+      "alt": "GreyNod Labs project card for Aura Manjus",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Aura Manjus is a Shopify e-commerce website built by GreyNod Labs and live at auramanjus.com. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Development of the online store on Shopify.",
+          "A custom user interface for the storefront.",
+          "Search engine optimisation (SEO) for the website.",
+          "Integration of a payment gateway for online payments."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Platform"
+      },
+      {
+        "type": "p",
+        "text": "The website runs on Shopify, with a custom user interface designed and built by GreyNod Labs."
+      }
+    ],
+    "projectUrl": "https://auramanjus.com/",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-thathva",
+    "slug": "thathva",
+    "title": "Thathva",
+    "summary": "A Shopify e-commerce store: store development, custom UI, SEO and payment gateway integration.",
+    "category": "ecommerce",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "Shopify store development",
+      "Custom UI",
+      "SEO",
+      "Payment gateway integration"
+    ],
+    "tags": [
+      "Shopify",
+      "SEO"
+    ],
+    "displayOrder": 3,
+    "coverImage": {
+      "src": "/images/projects/thathva.webp",
+      "alt": "GreyNod Labs project card for Thathva",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Thathva is a Shopify e-commerce website built by GreyNod Labs and live at thathva.in. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Development of the online store on Shopify.",
+          "A custom user interface for the storefront.",
+          "Search engine optimisation (SEO) for the website.",
+          "Integration of a payment gateway for online payments."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Platform"
+      },
+      {
+        "type": "p",
+        "text": "The website runs on Shopify, with a custom user interface designed and built by GreyNod Labs."
+      }
+    ],
+    "projectUrl": "https://thathva.in/",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-sugoi-merch",
+    "slug": "sugoi-merch",
+    "title": "Sugoi Merch",
+    "summary": "A Shopify e-commerce store: store development, custom UI and SEO.",
+    "category": "ecommerce",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "Shopify store development",
+      "Custom UI",
+      "SEO"
+    ],
+    "tags": [
+      "Shopify",
+      "SEO"
+    ],
+    "displayOrder": 4,
+    "coverImage": {
+      "src": "/images/projects/sugoi-merch.webp",
+      "alt": "GreyNod Labs project card for Sugoi Merch",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Sugoi Merch is a Shopify e-commerce website built by GreyNod Labs and live at sugoimerch.in. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Development of the online store on Shopify.",
+          "A custom user interface for the storefront.",
+          "Search engine optimisation (SEO) for the website."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Platform"
+      },
+      {
+        "type": "p",
+        "text": "The website runs on Shopify, with a custom user interface designed and built by GreyNod Labs."
+      }
+    ],
+    "projectUrl": "https://www.sugoimerch.in/",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-essal-group-uae",
+    "slug": "essal-group-uae",
+    "title": "Essal Group UAE",
+    "summary": "A WooCommerce e-commerce website: development, custom UI, SEO and payment gateway integration.",
+    "category": "ecommerce",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "WooCommerce development",
+      "Custom UI",
+      "SEO",
+      "Payment gateway integration"
+    ],
+    "tags": [
+      "WooCommerce",
+      "SEO"
+    ],
+    "displayOrder": 5,
+    "coverImage": {
+      "src": "/images/projects/essal-group-uae.webp",
+      "alt": "GreyNod Labs project card for Essal Group UAE",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Essal Group UAE is a WooCommerce e-commerce website built by GreyNod Labs and live at essalgroupuae.com. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Development of the online store on WooCommerce.",
+          "A custom user interface for the storefront.",
+          "Search engine optimisation (SEO) for the website.",
+          "Integration of a payment gateway for online payments."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Platform"
+      },
+      {
+        "type": "p",
+        "text": "The website runs on WooCommerce, with a custom user interface designed and built by GreyNod Labs."
+      }
+    ],
+    "projectUrl": "https://essalgroupuae.com/",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-essal-uae",
+    "slug": "essal-uae",
+    "title": "Essal UAE",
+    "summary": "A WooCommerce e-commerce website: development, custom UI and SEO.",
+    "category": "ecommerce",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "WooCommerce development",
+      "Custom UI",
+      "SEO"
+    ],
+    "tags": [
+      "WooCommerce",
+      "SEO"
+    ],
+    "displayOrder": 6,
+    "coverImage": {
+      "src": "/images/projects/essal-uae.webp",
+      "alt": "GreyNod Labs project card for Essal UAE",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Essal UAE is a WooCommerce e-commerce website built by GreyNod Labs and live at essaluae.com. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Development of the online store on WooCommerce.",
+          "A custom user interface for the storefront.",
+          "Search engine optimisation (SEO) for the website."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Platform"
+      },
+      {
+        "type": "p",
+        "text": "The website runs on WooCommerce, with a custom user interface designed and built by GreyNod Labs."
+      }
+    ],
+    "projectUrl": "https://essaluae.com/",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-mr-analyst",
+    "slug": "mr-analyst",
+    "title": "MR Analyst",
+    "summary": "A custom website with a bespoke UI and customer-focused features, with free hosting.",
+    "category": "custom-development",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "Custom website UI",
+      "Customer-focused features",
+      "Free hosting"
+    ],
+    "tags": [],
+    "displayOrder": 7,
+    "coverImage": {
+      "src": "/images/projects/mr-analyst.webp",
+      "alt": "GreyNod Labs project card for MR Analyst",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "MR Analyst is a custom-developed website built by GreyNod Labs and live at mranalyst.co.uk. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "A bespoke user interface designed for the site.",
+          "Customer-focused features.",
+          "Website hosting provided at no charge."
+        ]
+      }
+    ],
+    "projectUrl": "https://mranalyst.co.uk/",
+    "status": "published",
+    "featured": true,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-indian-dropshipings",
+    "slug": "indian-dropshipings",
+    "title": "Indian Dropshipings",
+    "summary": "A custom-developed website, with free hosting.",
+    "category": "custom-development",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "Custom website development",
+      "Free hosting"
+    ],
+    "tags": [],
+    "displayOrder": 8,
+    "coverImage": {
+      "src": "/images/projects/indian-dropshipings.webp",
+      "alt": "GreyNod Labs project card for Indian Dropshipings",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Indian Dropshipings is a custom-developed website built by GreyNod Labs and live at indiandropshipings.com. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Custom development of the website.",
+          "Website hosting provided at no charge."
+        ]
+      }
+    ],
+    "projectUrl": "https://indiandropshipings.com/",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-manchester-auto-cars",
+    "slug": "manchester-auto-cars",
+    "title": "Manchester Auto Cars",
+    "summary": "A custom-developed website with a custom CMS and SEO, with free hosting.",
+    "category": "custom-development",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "Custom website development",
+      "Custom CMS",
+      "SEO",
+      "Free hosting"
+    ],
+    "tags": [
+      "SEO"
+    ],
+    "displayOrder": 9,
+    "coverImage": {
+      "src": "/images/projects/manchester-auto-cars.webp",
+      "alt": "GreyNod Labs project card for Manchester Auto Cars",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Manchester Auto Cars is a custom-developed website built by GreyNod Labs and live at manchesterautocars.com. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Custom development of the website.",
+          "A custom content management system (CMS) so the site's content can be maintained.",
+          "Search engine optimisation (SEO) for the website.",
+          "Website hosting provided at no charge."
+        ]
+      }
+    ],
+    "projectUrl": "https://manchesterautocars.com/",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-godfathers-autoworks",
+    "slug": "godfathers-autoworks",
+    "title": "Godfather's Autoworks",
+    "summary": "A custom-developed website with a custom CMS and SEO, with free hosting.",
+    "category": "custom-development",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "Custom website development",
+      "Custom CMS",
+      "SEO",
+      "Free hosting"
+    ],
+    "tags": [
+      "SEO"
+    ],
+    "displayOrder": 10,
+    "coverImage": {
+      "src": "/images/projects/godfathers-autoworks.webp",
+      "alt": "GreyNod Labs project card for Godfather's Autoworks",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Godfather's Autoworks is a custom-developed website built by GreyNod Labs and live at godfathersautoworks.co.uk. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Custom development of the website.",
+          "A custom content management system (CMS) so the site's content can be maintained.",
+          "Search engine optimisation (SEO) for the website.",
+          "Website hosting provided at no charge."
+        ]
+      }
+    ],
+    "projectUrl": "https://www.godfathersautoworks.co.uk/",
+    "status": "published",
+    "featured": false,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  },
+  {
+    "id": "prj-balussery-town-lions-club",
+    "slug": "balussery-town-lions-club",
+    "title": "Balussery Town Lions Club",
+    "summary": "A community website for a local club: website development, SEO and free hosting.",
+    "category": "business-community",
+    "engagement": "unconfirmed",
+    "servicesDelivered": [
+      "Club website development",
+      "SEO",
+      "Free hosting"
+    ],
+    "tags": [
+      "SEO"
+    ],
+    "displayOrder": 11,
+    "coverImage": {
+      "src": "/images/projects/balussery-town-lions-club.webp",
+      "alt": "GreyNod Labs project card for Balussery Town Lions Club",
+      "width": 1200,
+      "height": 750
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Balussery Town Lions Club is a community website built by GreyNod Labs and live at balusserytownlionsclub.github.io. This page lists the work GreyNod Labs carried out on the project."
+      },
+      {
+        "type": "h2",
+        "text": "Work performed"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Design and development of the club's community website.",
+          "Search engine optimisation (SEO) for the website.",
+          "Website hosting provided at no charge."
+        ]
+      }
+    ],
+    "projectUrl": "https://balusserytownlionsclub.github.io/",
+    "status": "published",
+    "featured": true,
+    "publishedAt": "2026-10-11",
+    "updatedAt": "2026-10-11",
+    "needsConfirmation": true,
+    "seo": {
+      "indexable": false
+    }
+  }
+]

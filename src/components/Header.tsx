@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { ArrowRight, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { NAV } from '@/content/site';
 import { Logo } from './Logo';
 
@@ -104,12 +104,6 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          {/* The wrapper (not the .btn itself) carries `hidden`: .btn is unlayered CSS and would override Tailwind's display utilities. Below 34rem the CTA lives in the mobile menu instead. */}
-          <div className="hidden min-[34rem]:block">
-            <Link href="/contact" className="btn btn-outline btn-sm whitespace-nowrap" style={{ minHeight: "2.75rem" }}>
-              Request a Consultation <ArrowRight size={15} className="arrow" aria-hidden="true" />
-            </Link>
-          </div>
           <button
             ref={buttonRef}
             type="button"
@@ -153,9 +147,6 @@ export function Header() {
                   </li>
                 ))}
               </ul>
-              <Link href="/contact" className="btn btn-primary mt-8 w-full">
-                Request a Consultation <ArrowRight size={16} className="arrow" aria-hidden="true" />
-              </Link>
             </nav>
           </motion.div>
         )}

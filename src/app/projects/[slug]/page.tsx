@@ -11,6 +11,7 @@ import { ContentBlocks } from '@/components/ContentBlocks';
 import { ProjectCard } from '@/components/ProjectCard';
 import { ButtonLink } from '@/components/ButtonLink';
 import { CtaBand } from '@/components/CtaBand';
+import { ProjectPreview } from '@/components/ProjectPreview';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => getProjects().map((p) => ({ slug: p.slug }));
@@ -57,6 +58,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             {p.objective && (<div className="prose-gn mt-8"><h2>Objective</h2><p>{p.objective}</p></div>)}
             {p.approach && (<div className="prose-gn mt-8"><h2>Approach</h2><ul>{p.approach.map((a) => <li key={a}>{a}</li>)}</ul></div>)}
             {p.outcomes && (<div className="prose-gn mt-8"><h2>Documented outcomes</h2><ul>{p.outcomes.map((a) => <li key={a}>{a}</li>)}</ul></div>)}
+            {p.projectUrl && <ProjectPreview url={p.projectUrl} title={p.title} />}
             {p.gallery && p.gallery.length > 0 && (
               <ul className="mt-10 grid gap-4 sm:grid-cols-2">
                 {p.gallery.map((g) => (<li key={g.src}><Image src={g.src} alt={g.alt} width={g.width} height={g.height} className="rounded-xl border border-line-light" /></li>))}
@@ -72,7 +74,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 <div><dt className="font-semibold">Work performed</dt><dd className="mt-1"><ul className="list-disc space-y-1 pl-4 text-muted-dark">{p.servicesDelivered.map((t) => <li key={t}>{t}</li>)}</ul></dd></div>
                 {p.tags.length > 0 && <div><dt className="font-semibold">Platform</dt><dd className="mt-1 flex flex-wrap gap-2">{p.tags.filter((t) => t !== 'SEO').map((t) => <span key={t} className="rounded-full bg-violet/15 px-2.5 py-1 text-xs font-semibold text-violet-deep">{t}</span>)}</dd></div>}
               </dl>
-              <ButtonLink href="/contact" className="mt-6 w-full" arrow>Request a Consultation</ButtonLink>
             </div>
           </aside>
         </div>
