@@ -70,11 +70,22 @@ export function ContactForm({ groups, variant = 'compact', defaultService = '' }
       return;
     }
 
-    const url = buildWhatsAppUrl({ name, email, service: labelFor(service), message });
-    setBusy(true);
-    timer.current = setTimeout(() => setBusy(false), 3000);
-    window.open(url, '_blank', 'noopener,noreferrer');
-    setOpened(url);
+    
+const url = buildWhatsAppUrl({ name, email, service: labelFor(service), message });
+setBusy(true);
+timer.current = setTimeout(() => setBusy(false), 3000);
+
+// Track the enquiry button click without sending form contents to GA4.
+if (typeof window.gtag === 'function') {
+  window.gtag('event', 'whatsapp_click', {
+    event_category: 'contact',
+    event_label: 'contact_form',
+  });
+}
+
+window.open(url, '_blank', 'noopener,noreferrer');
+setOpened(url);
+
   }
 
   return (
