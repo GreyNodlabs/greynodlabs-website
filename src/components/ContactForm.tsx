@@ -5,7 +5,15 @@ import { ArrowRight, MessageCircle } from 'lucide-react';
 import { SITE } from '@/content/site';
 import type { EnquiryGroup } from '@/lib/content';
 import { EMAIL_RE, buildWhatsAppUrl } from '@/lib/whatsapp';
-
+declare global {
+  interface Window {
+    gtag?: (
+      command: 'event',
+      eventName: string,
+      eventParams?: Record<string, string>
+    ) => void;
+  }
+}
 type Errors = Partial<Record<'name' | 'email' | 'service' | 'message', string>>;
 
 interface Props {
@@ -76,12 +84,10 @@ setBusy(true);
 timer.current = setTimeout(() => setBusy(false), 3000);
 
 // Track the enquiry button click without sending form contents to GA4.
-if (typeof window.gtag === 'function') {
-  window.gtag('event', 'whatsapp_click', {
-    event_category: 'contact',
-    event_label: 'contact_form',
-  });
-}
+window.gtag?.('event', 'whatsapp_click', {
+  event_category: 'contact',
+  event_label: 'contact_form',
+});
 
 window.open(url, '_blank', 'noopener,noreferrer');
 setOpened(url);
