@@ -44,11 +44,7 @@
     "bio": [
       "Abhinav is Co-founder and Head of Cybersecurity at GreyNod Labs, with a postgraduate qualification in Cybersecurity and a professional focus on SOC analysis and cybersecurity research."
     ],
-    "qualifications": [
-      {
-        "title": "Postgraduate Diploma in Cybersecurity"
-      }
-    ],
+    "qualifications": [],
     "certifications": [
       {
         "title": "eJPT Certified"
@@ -57,12 +53,6 @@
     "links": [],
     "displayOrder": 2,
     "status": "published",
-    "portrait": {
-      "src": "/images/founders/abhinav.webp",
-      "alt": "Abhinav",
-      "width": 640,
-      "height": 640
-    },
     "skills": [
       "SOC Analyst",
       "Cybersecurity Researcher"
