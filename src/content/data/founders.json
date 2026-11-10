@@ -3,7 +3,7 @@
     "id": "founder-vishnu-prasad",
     "slug": "vishnu-prasad",
     "name": "Vishnu Prasad",
-    "role": "Co-founder & Managing Director",
+    "role": "Founder & Managing Director",
     "bio": [
       "Vishnu Prasad is Co-founder and Managing Director of GreyNod Labs, with a background in Computer Science and interests spanning cybersecurity research, web and e-commerce development, networking, and IoT technologies."
     ],
@@ -40,7 +40,7 @@
     "id": "founder-abhinav",
     "slug": "abhinav",
     "name": "Abhinav",
-    "role": "Co-founder & Head of Cybersecurity",
+    "role": "Director of Cybersecurity",
     "bio": [
       "Abhinav is Co-founder and Head of Cybersecurity at GreyNod Labs, with a postgraduate qualification in Cybersecurity and a professional focus on SOC analysis and cybersecurity research."
     ],
@@ -56,6 +56,12 @@
     "skills": [
       "SOC Analyst",
       "Cybersecurity Researcher"
-    ]
+    ],
+    "portrait": {
+      "src": "https://res.cloudinary.com/m4yplvgw/image/upload/v1794317247/greynod-labs/founders/evzg8cvwqzhywpenj3y7.webp",
+      "width": 640,
+      "height": 640,
+      "alt": "Portrait of Abhinav"
+    }
   }
 ]
