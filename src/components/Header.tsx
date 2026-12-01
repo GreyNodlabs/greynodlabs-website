@@ -79,13 +79,13 @@ export function Header() {
         <Logo priority width={104} />
 
         <nav aria-label="Primary" className="hidden md:block">
-          <ul className="flex items-center gap-9">
+          <ul className="flex items-center gap-5 lg:gap-9">
             {NAV.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   aria-current={isActive(item.href) ? 'page' : undefined}
-                  className={`relative py-2 text-sm font-medium transition-colors hover:text-white ${
+                  className={`relative whitespace-nowrap py-2 text-sm font-medium transition-colors hover:text-white ${
                     isActive(item.href) ? 'text-white' : 'text-muted-light'
                   }`}
                 >

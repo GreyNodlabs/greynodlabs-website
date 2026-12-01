@@ -1,6 +1,6 @@
 # GreyNod Labs
 
-> GreyNod Labs is a business based in Kozhikode, Kerala, India. It offers cybersecurity services (web application and API security testing, VAPT, external and internal penetration testing, WordPress and Shopify security reviews) and development services (website development, e-commerce and Shopify store development, website maintenance, SEO setup and optimization).
+> GreyNod Labs is a business based in Balussery, Kerala, India. It offers cybersecurity services (web application and API security testing, VAPT, external and internal penetration testing, WordPress and Shopify security reviews) and development services (website development, e-commerce and Shopify store development, website maintenance, SEO setup and optimization).
 
 This file is an optional, human-readable summary for language-model tools. It is not a ranking signal.
 
@@ -12,6 +12,7 @@ This file is an optional, human-readable summary for language-model tools. It is
 - [API security testing](https://greynodlabs.com/services/api-security)
 - [Projects](https://greynodlabs.com/projects)
 - [Insights](https://greynodlabs.com/insights): articles on security and web development
+- [Training & Internships](https://greynodlabs.com/internships): free cybersecurity internship and fee-based cybersecurity training programmes
 - [About](https://greynodlabs.com/about)
 - [Connect](https://greynodlabs.com/connect): links to WhatsApp, website, email and social profiles
 - [Contact](https://greynodlabs.com/contact): greynodlabs@gmail.com, WhatsApp +91 98465 14798

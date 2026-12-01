@@ -8,7 +8,7 @@ import { getArticles, getProjects, getServicePages, getFounderProfiles, isIndexa
  * lastModified is only emitted where a real updatedAt exists in content.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = ['/', '/services', '/projects', '/insights', '/about', '/contact', '/connect', '/privacy', '/terms', '/responsible-disclosure', '/vapt-scope'];
+  const staticRoutes = ['/', '/services', '/projects', '/insights', '/internships', '/about', '/contact', '/connect', '/privacy', '/terms', '/responsible-disclosure', '/vapt-scope'];
   return [
     ...staticRoutes.map((p) => ({ url: absoluteUrl(p) })),
     ...getServicePages().filter((s) => isIndexable(s.seo)).map((s) => ({ url: absoluteUrl(`/services/${s.slug}`), ...(s.updatedAt ? { lastModified: s.updatedAt } : {}) })),

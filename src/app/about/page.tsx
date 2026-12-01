@@ -12,7 +12,7 @@ import { breadcrumbLd, personLd } from '@/lib/jsonld';
 
 export const metadata: Metadata = buildMetadata({
   title: 'About Us',
-  description: 'GreyNod Labs offers cybersecurity services and website development from Kozhikode, Kerala, India. Meet the co-founders, Vishnu Prasad and Abhinav.',
+  description: 'GreyNod Labs offers cybersecurity services and website development from Balussery, Kerala, India. Meet the co-founders, Vishnu Prasad and Abhinav.',
   path: '/about',
   eyebrow: 'About',
 });
@@ -44,7 +44,7 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={0.1}>
             <div className="prose-gn">
-              <p>GreyNod Labs is a business based in Kozhikode, Kerala, India. We offer cybersecurity services, including VAPT and security testing, and development services, including websites, e-commerce and Shopify stores, maintenance and SEO.</p>
+              <p>GreyNod Labs is a business based in Balussery, Kerala, India. We offer cybersecurity services, including VAPT and security testing, and development services, including websites, e-commerce and Shopify stores, maintenance and SEO.</p>
               <p>Both sides of the business share the same aim: practical, clearly explained work that helps businesses stay secure and grow online.</p>
               <h2>Our mission</h2>
               <p>To help businesses secure today and protect tomorrow with practical security testing, clear communication and well-built digital products.</p>
