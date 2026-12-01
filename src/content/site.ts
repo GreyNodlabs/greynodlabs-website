@@ -5,7 +5,7 @@ export const SITE = {
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://greynodlabs.com').replace(/\/$/, ''),
   tagline: 'Secure • Assess • Advance',
   description:
-    'GreyNod Labs is a business based in Kozhikode, Kerala, India, offering cybersecurity services (VAPT and security testing) and website development, e-commerce and Shopify development, website maintenance and SEO setup.',
+    'GreyNod Labs is a business based in Balussery, Kerala, India, offering cybersecurity services (VAPT and security testing) and website development, e-commerce and Shopify development, website maintenance and SEO setup.',
   shortDescription:
     'Cybersecurity, VAPT, website development and e-commerce solutions for businesses.',
   /** Owner-confirmed contact details (see docs/missing-content.md). */
@@ -17,10 +17,18 @@ export const SITE = {
   phoneTel: '+919846514798',
   whatsappNumber: '919846514798',
   whatsappUrl: 'https://wa.me/919846514798',
-  location: 'Kozhikode, Kerala, India',
-  addressLocality: 'Kozhikode',
+  /** Short form for running text. */
+  location: 'Balussery, Kerala, India',
+  /** Full office address as displayed on the website. */
+  addressText: 'SH34, Vattoli Bazar, Balussery, Panangad, Keralam 673612, India.',
+  /** Structured address fields (used in schema.org data). */
+  streetAddress: 'SH34, Vattoli Bazar',
+  addressLocality: 'Balussery, Panangad',
   addressRegion: 'Kerala',
+  postalCode: '673612',
   addressCountry: 'IN',
+  /** Google Maps sharing link for directions. */
+  mapsUrl: 'https://share.google/L5prXTCyQJjaa4CyI',
   locale: 'en_IN',
   language: 'en',
   /** Owner-confirmed official profiles. (The old Medium link from the ZIP was removed until confirmed.) */
@@ -39,6 +47,7 @@ export const NAV = [
   { label: 'Services', href: '/services' },
   { label: 'Projects', href: '/projects' },
   { label: 'Insights', href: '/insights' },
+  { label: 'Training & Internships', href: '/internships' },
   { label: 'About', href: '/about' },
 ] as const;
 
@@ -48,6 +57,7 @@ export const FOOTER_GROUPS = {
     { label: 'Services', href: '/services' },
     { label: 'Projects', href: '/projects' },
     { label: 'Insights', href: '/insights' },
+    { label: 'Training & Internships', href: '/internships' },
     { label: 'About', href: '/about' },
     { label: 'Contact', href: '/contact' },
   ],

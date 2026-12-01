@@ -19,10 +19,13 @@ export const organizationLd = () => ({
   telephone: SITE.phoneTel,
   address: {
     '@type': 'PostalAddress',
+    streetAddress: SITE.streetAddress,
     addressLocality: SITE.addressLocality,
     addressRegion: SITE.addressRegion,
+    postalCode: SITE.postalCode,
     addressCountry: SITE.addressCountry,
   },
+  hasMap: SITE.mapsUrl,
   contactPoint: [
     { '@type': 'ContactPoint', contactType: 'customer support', email: SITE.email, telephone: SITE.phoneTel },
   ],

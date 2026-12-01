@@ -5,7 +5,7 @@ import { useInView, useReducedMotion } from 'motion/react';
 import { PROCESS } from '@/content/site';
 
 /** Four connected nodes. Content is plain HTML; Anime.js (lazy) only draws the connector and pulses the nodes. */
-export function ProcessTimeline() {
+export function ProcessTimeline({ steps = PROCESS }: { steps?: readonly { step: string; title: string; text: string }[] } = {}) {
   const ref = useRef<HTMLOListElement>(null);
   const inView = useInView(ref, { once: true, margin: '0px 0px -15% 0px' });
   const reduce = useReducedMotion();
@@ -42,7 +42,7 @@ export function ProcessTimeline() {
         <line x1="2" y1="0.5" x2="98" y2="0.5" stroke="rgba(155,134,255,.25)" strokeWidth="1" vectorEffect="non-scaling-stroke" />
         <line className="proc-line" x1="2" y1="0.5" x2="98" y2="0.5" stroke="#9b86ff" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
       </svg>
-      {PROCESS.map((p) => (
+      {steps.map((p) => (
         <li key={p.step} className="relative">
           <span className="proc-node relative z-10 block size-4 rounded-full bg-violet shadow-[0_0_0_6px_rgba(127,101,255,.2)]" aria-hidden="true" />
           <p className="mt-6 text-4xl font-extrabold tracking-tight text-violet-soft">{p.step}</p>

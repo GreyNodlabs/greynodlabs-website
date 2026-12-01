@@ -35,7 +35,13 @@ export function Footer() {
               <li><a href={`mailto:${SITE.email}`} className="break-all hover:text-white">{SITE.email}</a></li>
               <li><a href={`mailto:${SITE.emailSecondary}`} className="break-all hover:text-white">{SITE.emailSecondary}</a></li>
               <li><a href={`tel:${SITE.phoneTel}`} className="hover:text-white">{SITE.phoneDisplay}</a></li>
-              <li>{SITE.location}</li>
+              <li>
+                <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                  {SITE.name}
+                  <br />
+                  {SITE.addressText}
+                </a>
+              </li>
             </ul>
           </div>
           <Group title="Quick Links" links={FOOTER_GROUPS.quick} />

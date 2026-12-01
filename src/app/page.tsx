@@ -224,7 +224,11 @@ export default function HomePage() {
                 <MapPin size={20} className="mt-0.5 text-violet-soft" aria-hidden="true" />
                 <div>
                   <p className="text-sm font-bold">Location</p>
-                  <p className="text-sm text-muted-light">{SITE.location}</p>
+                  <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" className="text-sm text-muted-light hover:text-white">
+                    {SITE.name}
+                    <br />
+                    {SITE.addressText}
+                  </a>
                 </div>
               </li>
               <li className="flex items-start gap-3">
